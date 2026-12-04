@@ -29,18 +29,35 @@ void binomial_small() {
     (void)result;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int bright_thorn();
-extern "C" void golden_summit();
-extern "C" void amber_bridge();
-extern "C" void calm_summit();
+extern "C" void eager_beacon();
+extern "C" void quiet_meadow();
+extern "C" void cedar_prism();
 
 int main() {
     text_length();
     count_multiples();
     count_zeros();
     binomial_small();
-    golden_summit();
-    amber_bridge();
-    calm_summit();
+    sum_range();
+    divisor_count();
+    eager_beacon();
+    quiet_meadow();
+    cedar_prism();
     return bright_thorn();
 }
